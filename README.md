@@ -1,1 +1,11 @@
-# shopping-list-assignment
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>shopping list Assignment</title>
+</head>
+<body>
+ <h1>JavaScript Array Assignment</h1>
+  <script src="array.js"></script>
+</body>
+</html>
